@@ -1,12 +1,8 @@
+
 import 'package:flutter/material.dart';
 import '../widgets/newsfeed_card.dart';
 
 // The newsfeed: a list of two posts.
-// TODO: Post 1 is YOUR post. Replace 'Your Name' with your own name
-// and write your own post text.
-// TODO: Post 2 is by a CLASSMATE you pick. Replace "Classmate's Name"
-// with their name and write their post text.
-
 class Post {
   Post({
     required this.authorName,
@@ -14,6 +10,7 @@ class Post {
     required this.text,
     required this.likes,
     this.imageAsset,
+    this.avatarAsset,
   });
 
   final String authorName;
@@ -21,6 +18,7 @@ class Post {
   final String text;
   int likes;
   final String? imageAsset;
+  final String? avatarAsset;
 }
 
 class NewsFeedScreen extends StatefulWidget {
@@ -34,19 +32,18 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
   final List<Post> _posts = [
     Post(
       authorName: 'Roseann Vista',
-      date: 'October 11',
+      date: 'October 22',
       text: '^_^',
       likes: 50,
+      avatarAsset: 'assets/icons/pfp1.png',
       imageAsset: 'assets/images/#conan.jpg',
     ),
     Post(
-      authorName: "Bryannica Nepomuceno",
-      date: 'December 2',
+      authorName: 'Bryannica Nepomuceno',
+      date: 'December 28',
       text: 'AMAZING!!!',
       likes: 200,
-      // TODO: Add an image file named post_image.png to assets/images/,
-      // or change this path to your own image. If the file is missing,
-      // the card shows a grey placeholder instead of crashing.
+      avatarAsset: 'assets/icons/pfp2.jpg',
       imageAsset: 'assets/images/wallpaper.png',
     ),
   ];
@@ -63,12 +60,14 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       itemCount: _posts.length,
       itemBuilder: (context, index) {
         final post = _posts[index];
+
         return NewsFeedCard(
           authorName: post.authorName,
           date: post.date,
           text: post.text,
           likes: post.likes,
           imageAsset: post.imageAsset,
+          avatarAsset: post.avatarAsset,
           onLike: () => _likePost(index),
         );
       },
