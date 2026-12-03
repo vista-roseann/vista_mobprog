@@ -1,7 +1,15 @@
+<<<<<<< HEAD
 import 'package:flutter/material.dart';
 import '../widgets/newsfeed_card.dart';
 
 /// A single newsfeed post. Each post has its own content and optional image.
+=======
+
+import 'package:flutter/material.dart';
+import '../widgets/newsfeed_card.dart';
+
+// The newsfeed: a list of two posts.
+>>>>>>> 33c34f8783092bc81f150fa8722d27233ba11ca7
 class Post {
   Post({
     required this.authorName,
@@ -28,6 +36,7 @@ class NewsFeedScreen extends StatefulWidget {
 }
 
 class _NewsFeedScreenState extends State<NewsFeedScreen> {
+<<<<<<< HEAD
   // Part B: ten posts with different values. Images are optional.
   final List<Post> _posts = [
     Post(authorName: 'Roseann Vista', date: 'November 30', text: '^_^', likes: 50,
@@ -46,6 +55,31 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
 
   void _likePost(int index) {
     setState(() => _posts[index].likes += 1);
+=======
+  final List<Post> _posts = [
+    Post(
+      authorName: 'Roseann Vista',
+      date: 'October 22',
+      text: '^_^',
+      likes: 50,
+      avatarAsset: 'assets/icons/pfp1.png',
+      imageAsset: 'assets/images/#conan.jpg',
+    ),
+    Post(
+      authorName: 'Bryannica Nepomuceno',
+      date: 'December 28',
+      text: 'AMAZING!!!',
+      likes: 200,
+      avatarAsset: 'assets/icons/pfp2.jpg',
+      imageAsset: 'assets/images/wallpaper.png',
+    ),
+  ];
+
+  void _likePost(int index) {
+    setState(() {
+      _posts[index].likes += 1;
+    });
+>>>>>>> 33c34f8783092bc81f150fa8722d27233ba11ca7
   }
 
   @override
@@ -54,6 +88,10 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       itemCount: _posts.length,
       itemBuilder: (context, index) {
         final post = _posts[index];
+<<<<<<< HEAD
+=======
+
+>>>>>>> 33c34f8783092bc81f150fa8722d27233ba11ca7
         return NewsFeedCard(
           authorName: post.authorName,
           date: post.date,

@@ -25,6 +25,7 @@ class MyApp extends StatelessWidget {
         return MaterialApp(
           debugShowCheckedModeBanner: false,
           scrollBehavior: const _CleanScrollBehavior(),
+<<<<<<< HEAD
           title: 'VistaSpace',
           theme: ThemeData(
             primaryColor: AppColors.primary,
@@ -32,6 +33,14 @@ class MyApp extends StatelessWidget {
             appBarTheme: const AppBarTheme(
               backgroundColor: AppColors.white,
               foregroundColor: AppColors.black,
+=======
+          title: 'Facebook',
+          theme: ThemeData(
+            primaryColor: AppColors.facebookBlue,
+            scaffoldBackgroundColor: AppColors.background,
+            appBarTheme: const AppBarTheme(
+              backgroundColor: AppColors.white,
+>>>>>>> 33c34f8783092bc81f150fa8722d27233ba11ca7
               elevation: 1,
             ),
           ),
